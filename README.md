@@ -20,11 +20,6 @@ Here are some ideas to get you started:
 [![https://ai.com/](https://img.shields.io/badge/chat-gpt-pink?logo=TailwindCSS)](https://ai.com/)
 [![https://www.youtube.com/@czl97](https://img.shields.io/badge/youtube-channel-red?logo=Youtube)](https://www.youtube.com/@czl97)
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=changzhenlin&theme=onedark&column=-1)](https://github.com/ryo-ma/github-profile-trophy)
-
-
-![Snake animation](https://github.com/changzhenlin/changzhenlin/blob/output/github-contribution-grid-snake.svg)
-
 <!-- GitHub数据统计 -->
 <div align="center">
   <img height="137px" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=changzhenlin&hide_title=true&hide_border=true&show_icons=trueline_height=21&text_color=000&icon_color=000&theme=graywhite" />
