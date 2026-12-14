@@ -1,15 +1,9 @@
 <img src="assets/neon.svg" alt="Follow me ! or AI takes your job." width="100%">
 
-### Hi! there 👋
-
-
-Here are some ideas to get you started:
-
-- 😄 I’m a developer and shutterbug
-- 🔭 I’m currently working on a tech company in Beijing
-- 🌱 I’m currently learning ai
-- 🛺 I’m looking for help with my photo and my code
-- 💬 Ask me about everything
+<picture>
+  <source media="(max-width: 560px)" srcset="assets/terminal-mobile.svg">
+  <img src="assets/terminal.svg" width="100%" alt="Hi! there 👋 Here are some ideas to get you started: 😄 I’m a developer and shutterbug 🔭 I’m currently working on a tech company in Beijing 🌱 I’m currently learning ai 🛺 I’m looking for help with my photo and my code 💬 Ask me about everything">
+</picture>
 
 [![https://www.changzhenlin.top/](https://img.shields.io/badge/website-me-green?logo=Blogger)](https://www.changzhenlin.top)
 [![https://twitter.com/czltt](https://img.shields.io/badge/twitter-tyler-blue?logo=Twitter)](https://twitter.com/czltt)

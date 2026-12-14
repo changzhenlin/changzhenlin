@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="602" height="276" viewBox="0 0 602 276" role="img" aria-labelledby="title desc">
+  <title id="title">changzhenlin — zsh</title>
+  <desc id="desc">Hi! there 👋 Here are some ideas to get you started: 😄 I’m a developer and shutterbug 🔭 I’m currently working on a tech company in Beijing 🌱 I’m currently learning ai 🛺 I’m looking for help with my photo and my code 💬 Ask me about everything</desc>
+  <style>
+    text { fill: #e6edf3; font: 16.6px ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; font-variant-ligatures: none; }
+    .title { fill: #8b949e; font-size: 12px; text-anchor: middle; }
+    .emoji { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; text-anchor: middle; }
+    @media (prefers-reduced-motion: no-preference) {
+      .type { display: inline; animation: 18s step-end infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+      #output { animation: reset 18s infinite; }
+    }
+    @keyframes blink { 55% { opacity: 0; } }
+    @keyframes reset { 0%, 98% { opacity: 1; } 100% { opacity: 0; } }
+    /* The cover and cursor advance together, one 10-unit cell per keystroke. */
+    @keyframes line1 {
+      0% { transform: translateX(0px); animation-timing-function: steps(10); }
+      2% { transform: translateX(100px); }
+      2.2% { transform: translateX(120px); }
+      3.8% { transform: translateX(602px); }
+    }
+    @keyframes line2 {
+      0% { transform: translateX(-80px); }
+      3.8% { transform: translateX(0px); animation-timing-function: steps(39); }
+      11.6% { transform: translateX(390px); }
+      13.2% { transform: translateX(602px); }
+    }
+    @keyframes line3 {
+      0% { transform: translateX(-80px); }
+      14.4% { transform: translateX(0px); animation-timing-function: steps(30); }
+      20.4% { transform: translateX(300px); }
+      22% { transform: translateX(602px); }
+    }
+    @keyframes line4 {
+      0% { transform: translateX(-80px); }
+      22% { transform: translateX(0px); animation-timing-function: steps(50); }
+      32% { transform: translateX(500px); }
+      33.6% { transform: translateX(602px); }
+    }
+    @keyframes line5 {
+      0% { transform: translateX(-80px); }
+      33.6% { transform: translateX(0px); animation-timing-function: steps(25); }
+      38.6% { transform: translateX(250px); }
+      40.2% { transform: translateX(602px); }
+    }
+    @keyframes line6 {
+      0% { transform: translateX(-80px); }
+      40.2% { transform: translateX(0px); animation-timing-function: steps(46); }
+      49.4% { transform: translateX(460px); }
+      51% { transform: translateX(602px); }
+    }
+    @keyframes line7 {
+      0% { transform: translateX(-80px); }
+      51% { transform: translateX(0px); animation-timing-function: steps(23); }
+      55.6% { transform: translateX(230px); }
+    }
+  </style>
+  <defs>
+    <path id="prompt" d="M0 -11H4L8 -5L4 1H0L4 -5Z" fill="#39d353"/>
+    <g id="type">
+      <rect x="-.2" y="-18" width="682" height="23" fill="#0d1117"/>
+      <rect class="cursor" y="-14" width="9" height="18" rx="1.5" fill="#34b74a"/>
+    </g>
+    <clipPath id="screen"><rect x="10" y="35" width="582" height="231"/></clipPath>
+  </defs>
+  <rect x=".5" y=".5" width="601" height="275" rx="12" fill="#0d1117"/>
+  <path d="M.5 34V12.5Q.5 .5 12.5 .5H589.5Q601.5 .5 601.5 12.5V34Z" fill="#191e24"/>
+  <rect x=".5" y=".5" width="601" height="275" rx="12" fill="none" stroke="#30363d"/>
+  <circle cx="20" cy="17" r="5.5" fill="#ff5f57"/>
+  <circle cx="38" cy="17" r="5.5" fill="#febc2e"/>
+  <circle cx="56" cy="17" r="5.5" fill="#28c840"/>
+  <text class="title" x="301" y="21.5">changzhenlin — zsh</text>
+  <g id="output" clip-path="url(#screen)">
+    <g transform="translate(40 69)">
+      <use xlink:href="#prompt" x="-19"/>
+      <text textLength="90" lengthAdjust="spacingAndGlyphs">Hi! there</text>
+      <text class="emoji" x="110">👋</text>
+      <use xlink:href="#type" class="type" display="none" style="animation-name: line1"/>
+    </g>
+    <g transform="translate(40 97)">
+      <use xlink:href="#prompt" x="-19"/>
+      <text textLength="390" lengthAdjust="spacingAndGlyphs">Here are some ideas to get you started:</text>
+      <use xlink:href="#type" class="type" display="none" style="animation-name: line2"/>
+    </g>
+    <g transform="translate(70 135)">
+      <use xlink:href="#prompt" x="-49"/>
+      <text class="emoji" x="-20">😄</text>
+      <text textLength="300" lengthAdjust="spacingAndGlyphs">I’m a developer and shutterbug</text>
+      <use xlink:href="#type" class="type" display="none" style="animation-name: line3"/>
+    </g>
+    <g transform="translate(70 163)">
+      <use xlink:href="#prompt" x="-49"/>
+      <text class="emoji" x="-20">🔭</text>
+      <text textLength="500" lengthAdjust="spacingAndGlyphs">I’m currently working on a tech company in Beijing</text>
+      <use xlink:href="#type" class="type" display="none" style="animation-name: line4"/>
+    </g>
+    <g transform="translate(70 191)">
+      <use xlink:href="#prompt" x="-49"/>
+      <text class="emoji" x="-20">🌱</text>
+      <text textLength="250" lengthAdjust="spacingAndGlyphs">I’m currently learning ai</text>
+      <use xlink:href="#type" class="type" display="none" style="animation-name: line5"/>
+    </g>
+    <g transform="translate(70 219)">
+      <use xlink:href="#prompt" x="-49"/>
+      <text class="emoji" x="-20">🛺</text>
+      <text textLength="460" lengthAdjust="spacingAndGlyphs">I’m looking for help with my photo and my code</text>
+      <use xlink:href="#type" class="type" display="none" style="animation-name: line6"/>
+    </g>
+    <g transform="translate(70 247)">
+      <use xlink:href="#prompt" x="-49"/>
+      <text class="emoji" x="-20">💬</text>
+      <text textLength="230" lengthAdjust="spacingAndGlyphs">Ask me about everything</text>
+      <use xlink:href="#type" class="type" display="none" style="animation-name: line7"/>
+    </g>
+  </g>
+</svg>
