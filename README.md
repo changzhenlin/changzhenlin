@@ -1,3 +1,4 @@
+<img src="assets/neon.svg" alt="Follow me ! or AI takes your job." width="100%">
 
 ### Hi! there 👋
 

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1392" height="324" viewBox="0 0 116 27" role="img" aria-labelledby="title">
+  <title id="title">Follow me ! or AI takes your job.</title>
+  <defs>
+    <pattern id="grid" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect x=".1" y=".1" width=".8" height=".8" fill="#151725"/>
+    </pattern>
+    <filter id="neon" x="-5%" y="-15%" width="110%" height="130%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation=".65" result="aura"/>
+      <feMerge>
+        <feMergeNode in="aura"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Each horizontal unit is one LED, separated by the stroke dash pattern. -->
+    <path id="big-F" d="M0 0h7M0 1h7M0 2h2M0 3h2M0 4h6M0 5h6M0 6h2M0 7h2M0 8h2"/>
+    <path id="big-o" d="M1 2h5M0 3h2M5 3h2M0 4h2M5 4h2M0 5h2M5 5h2M0 6h2M5 6h2M0 7h2M5 7h2M1 8h5"/>
+    <path id="big-l" d="M0 0h2M0 1h2M0 2h2M0 3h2M0 4h2M0 5h2M0 6h2M0 7h2M1 8h3"/>
+    <path id="big-w" d="M0 2h2M7 2h2M0 3h2M7 3h2M0 4h2M4 4h1M7 4h2M0 5h2M3 5h3M7 5h2M0 6h2M3 6h3M7 6h2M0 7h4M5 7h4M1 8h2M6 8h2"/>
+    <path id="big-m" d="M0 2h4M5 2h3M0 3h2M4 3h1M7 3h2M0 4h2M4 4h1M7 4h2M0 5h2M4 5h1M7 5h2M0 6h2M4 6h1M7 6h2M0 7h2M4 7h1M7 7h2M0 8h2M4 8h1M7 8h2"/>
+    <path id="big-e" d="M1 2h5M0 3h2M5 3h2M0 4h2M5 4h2M0 5h7M0 6h2M0 7h2M1 8h6"/>
+    <path id="big-bang" d="M0 0h2M0 1h2M0 2h2M0 3h2M0 4h2M0 5h2M0 7h2M0 8h2"/>
+    <path id="big-arrow" d="M0 0h2M1 1h2M2 2h2M3 3h2M2 4h2M1 5h2M0 6h2"/>
+    <path id="sm-o" d="M1 2h3M0 3h1M4 3h1M0 4h1M4 4h1M0 5h1M4 5h1M1 6h3"/>
+    <path id="sm-r" d="M0 2h1M2 2h2M0 3h2M0 4h1M0 5h1M0 6h1"/>
+    <path id="sm-A" d="M1 0h3M0 1h1M4 1h1M0 2h1M4 2h1M0 3h5M0 4h1M4 4h1M0 5h1M4 5h1M0 6h1M4 6h1"/>
+    <path id="sm-I" d="M0 0h5M2 1h1M2 2h1M2 3h1M2 4h1M2 5h1M0 6h5"/>
+    <path id="sm-t" d="M1 0h1M1 1h1M0 2h4M1 3h1M1 4h1M1 5h1M2 6h2"/>
+    <path id="sm-a" d="M1 2h3M4 3h1M1 4h4M0 5h1M4 5h1M1 6h4"/>
+    <path id="sm-k" d="M0 0h1M0 1h1M0 2h1M3 2h1M0 3h1M2 3h1M0 4h2M0 5h1M2 5h1M0 6h1M3 6h1"/>
+    <path id="sm-e" d="M1 2h3M0 3h1M4 3h1M0 4h5M0 5h1M1 6h3"/>
+    <path id="sm-s" d="M1 2h4M0 3h1M1 4h3M4 5h1M0 6h4"/>
+    <path id="sm-y" d="M0 2h1M4 2h1M0 3h1M4 3h1M0 4h1M4 4h1M0 5h1M4 5h1M1 6h4M4 7h1M1 8h3"/>
+    <path id="sm-u" d="M0 2h1M4 2h1M0 3h1M4 3h1M0 4h1M4 4h1M0 5h1M4 5h1M1 6h4"/>
+    <path id="sm-j" d="M3 0h1M1 2h3M3 3h1M3 4h1M3 5h1M3 6h1M0 7h1M3 7h1M1 8h2"/>
+    <path id="sm-b" d="M0 0h1M0 1h1M0 2h1M2 2h2M0 3h2M4 3h1M0 4h1M4 4h1M0 5h1M4 5h1M0 6h4"/>
+    <path id="sm-dot" d="M0 5h2M0 6h2"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .arrow, .bang { animation: pulse 1.8s ease-in-out infinite; }
+      .inner { animation-delay: .26s; }
+      .bang { animation-delay: .52s; }
+      .follow, .me, .ai { animation: flicker 6s linear infinite; }
+      .me { animation-delay: 1.8s; }
+      .ai { animation-delay: 3.8s; }
+    }
+    @keyframes pulse {
+      0%, 65%, 100% { opacity: .43; }
+      18%, 32% { opacity: 1; }
+    }
+    @keyframes flicker {
+      0%, 5%, 7%, 10%, 13%, 100% { opacity: 1; }
+      6% { opacity: .55; }
+      11% { opacity: .47; }
+    }
+  </style>
+
+  <rect width="116" height="27" rx="2" fill="#050510"/>
+  <rect x="1" y="1" width="114" height="25" rx="1" fill="url(#grid)"/>
+  <g filter="url(#neon)" fill="none" stroke-width=".8" stroke-dasharray=".8 .2" stroke-dashoffset="-.1">
+    <g transform="translate(0 4.5)">
+      <g class="arrow" stroke="#9363ff">
+        <use xlink:href="#big-arrow" x="4"/>
+        <use xlink:href="#big-arrow" transform="translate(112 0) scale(-1 1)"/>
+      </g>
+      <g class="arrow inner" stroke="#ca86ff">
+        <use xlink:href="#big-arrow" x="10"/>
+        <use xlink:href="#big-arrow" transform="translate(106 0) scale(-1 1)"/>
+      </g>
+    </g>
+    <!-- Follow me ! -->
+    <g transform="translate(0 3.5)">
+      <g class="follow" stroke="#35f7ff">
+        <use xlink:href="#big-F" x="19"/>
+        <use xlink:href="#big-o" x="28"/>
+        <use xlink:href="#big-l" x="37"/>
+        <use xlink:href="#big-l" x="43"/>
+        <use xlink:href="#big-o" x="49"/>
+        <use xlink:href="#big-w" x="58"/>
+      </g>
+      <g class="me" stroke="#ff47bd">
+        <use xlink:href="#big-m" x="72"/>
+        <use xlink:href="#big-e" x="83"/>
+      </g>
+      <use class="bang" xlink:href="#big-bang" x="95" stroke="#ffeb45"/>
+    </g>
+    <!-- or AI takes your job. -->
+    <g transform="translate(0 15.5)" stroke="#d8edff">
+      <use xlink:href="#sm-o" x="6"/>
+      <use xlink:href="#sm-r" x="12"/>
+      <g class="ai" stroke="#ffeb45">
+        <use xlink:href="#sm-A" x="20"/>
+        <use xlink:href="#sm-I" x="26"/>
+      </g>
+      <use xlink:href="#sm-t" x="35"/>
+      <use xlink:href="#sm-a" x="40"/>
+      <use xlink:href="#sm-k" x="46"/>
+      <use xlink:href="#sm-e" x="51"/>
+      <use xlink:href="#sm-s" x="57"/>
+      <use xlink:href="#sm-y" x="66"/>
+      <use xlink:href="#sm-o" x="72"/>
+      <use xlink:href="#sm-u" x="78"/>
+      <use xlink:href="#sm-r" x="84"/>
+      <use xlink:href="#sm-j" x="91"/>
+      <use xlink:href="#sm-o" x="96"/>
+      <use xlink:href="#sm-b" x="102"/>
+      <use xlink:href="#sm-dot" x="108"/>
+    </g>
+  </g>
+</svg>
